@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.3/TapPaste.apk",
-  "notes": "Auto-update system + panel smooth band (flicker fix). Naya version aate hi app khud bata dega."
+  "versionCode": 10,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.4/TapPaste.apk",
+  "notes": "Panel saaf: har item par 'Paste' label hata diya, upar wala X bhi hata diya — bahar touch se panel khud hat jata hai."
 }
