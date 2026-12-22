@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.8",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.8/TapPaste.apk",
-  "notes": "Panel na khulne ki asli jad fix + download par bada percentage, progress bar aur liquid animation."
+  "versionCode": 25,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.9/TapPaste.apk",
+  "notes": "Panel jad fix + download percentage/progress bar + update ke baad Accessibility OFF-ON instruction app me."
 }
