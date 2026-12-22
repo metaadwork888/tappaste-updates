@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.6/TapPaste.apk",
-  "notes": "Paste bug fix (box yaad + dobara koshish) aur panel khulna-band hona dono smooth, flicker khatm."
+  "versionCode": 13,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.7/TapPaste.apk",
+  "notes": "Saved list ranking: item dabaye rakho, upar/neeche kheench kar chhod do — order save ho jayega, panel me bhi wahi ranking."
 }
