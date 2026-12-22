@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.3/TapPaste.apk",
-  "notes": "Saved list ke do system: Ranking aur Auto-Recent (Advance settings me ON/OFF, last use ka time bhi dikhega)."
+  "versionCode": 20,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.4/TapPaste.apk",
+  "notes": "Panel band hone ka flicker permanent fix: panel window hataya hi nahi jata, sirf smooth fade se gayab hota hai."
 }
