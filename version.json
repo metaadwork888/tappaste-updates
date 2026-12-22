@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.2",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.2/TapPaste.apk",
-  "notes": "Paste ab sirf tap kiye box me jayega, browser address bar me kabhi nahi."
+  "versionCode": 19,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.3/TapPaste.apk",
+  "notes": "Saved list ke do system: Ranking aur Auto-Recent (Advance settings me ON/OFF, last use ka time bhi dikhega)."
 }
