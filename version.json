@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.5/TapPaste.apk",
-  "notes": "Paste bug fix: tap kiya box yaad rakhta hai, paste na ho to dobara koshish — galti se copy nahi hoga. Panel khulne ki flicker/lag bhi khatm."
+  "versionCode": 12,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.6/TapPaste.apk",
+  "notes": "Paste bug fix (box yaad + dobara koshish) aur panel khulna-band hona dono smooth, flicker khatm."
 }
