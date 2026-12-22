@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.6/TapPaste.apk",
-  "notes": "App ke bahar bhi panel pakka khulega: khulte hi band ho jaane wala raasta band, dikhna bhi pakka."
+  "versionCode": 24,
+  "versionName": "3.8",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.8/TapPaste.apk",
+  "notes": "Panel na khulne ki asli jad fix + download par bada percentage, progress bar aur liquid animation."
 }
