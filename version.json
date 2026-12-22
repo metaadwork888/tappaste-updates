@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.4",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.4/TapPaste.apk",
-  "notes": "Panel band hone ka flicker permanent fix: panel window hataya hi nahi jata, sirf smooth fade se gayab hota hai."
+  "versionCode": 22,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v3.6/TapPaste.apk",
+  "notes": "App ke bahar bhi panel pakka khulega: khulte hi band ho jaane wala raasta band, dikhna bhi pakka."
 }
