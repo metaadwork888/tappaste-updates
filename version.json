@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.7/TapPaste.apk",
-  "notes": "Saved list ranking: item dabaye rakho, upar/neeche kheench kar chhod do — order save ho jayega, panel me bhi wahi ranking."
+  "versionCode": 14,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v2.8/TapPaste.apk",
+  "notes": "Ranking drag fix: item ab haath se nahi chhootega, neeche wala upar bhi jayega, aur ranking pakki save hogi."
 }
