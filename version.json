@@ -1,11 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "6.3",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v6.3/TapPaste.apk",
-  "notes": "Double paste band, email detect fix."
+  "versionCode": 50,
+  "versionName": "6.4",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v6.4/TapPaste.apk",
+  "notes": "Auto-detect accuracy pakki."
 }
-
-
 
 
 
