@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "6.0",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v6.0/TapPaste.apk",
-  "notes": "Auto-detect improve, label pehchan pakki."
+  "versionCode": 49,
+  "versionName": "6.3",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v6.3/TapPaste.apk",
+  "notes": "Double paste band, email detect fix."
 }
 
 
