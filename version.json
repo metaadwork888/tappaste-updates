@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "5.6",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v5.6/TapPaste.apk",
-  "notes": "Double paste rok + username detect + panel labels poore."
+  "versionCode": 44,
+  "versionName": "5.8",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v5.8/TapPaste.apk",
+  "notes": "Double paste band, First/Last detect, matching box na ho to paste nahi."
 }
 
 
