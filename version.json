@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "5.1",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v5.1/TapPaste.apk",
-  "notes": "Panel poora screen me fit, naam lines label ke saath dikhengi."
+  "versionCode": 39,
+  "versionName": "5.3",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v5.3/TapPaste.apk",
+  "notes": "Panel fit + detect system + cloud browser paste fix."
 }
 
 
