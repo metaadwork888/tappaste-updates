@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "7.0",
-  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v7.0/TapPaste.apk",
-  "notes": "Paste fail fix, 1000 situation testing pass."
+  "versionCode": 57,
+  "versionName": "7.1",
+  "apkUrl": "https://github.com/metaadwork888/tappaste-updates/releases/download/v7.1/TapPaste.apk",
+  "notes": "Direct paste fix, 5000 testing pass."
 }
 
 
